@@ -1,0 +1,5 @@
+ping3
+diagrams
+streamlit
+pandas
+tabulate

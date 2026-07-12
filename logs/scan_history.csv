@@ -1,0 +1,11 @@
+device_name,ip,role,status,latency_ms,timestamp
+Home Router,192.168.1.1,router,DOWN,,2026-07-11T22:14:47
+Google DNS,8.8.8.8,server,UP,22.45,2026-07-11T22:14:47
+Cloudflare DNS,1.1.1.1,server,UP,18.15,2026-07-11T22:14:47
+Local Gateway,192.168.1.254,router,DOWN,,2026-07-11T22:14:47
+Test Server,192.168.1.10,server,DOWN,,2026-07-11T22:14:47
+Home Router,192.168.1.1,router,DOWN,,2026-07-11T22:16:18
+Google DNS,8.8.8.8,server,UP,18.98,2026-07-11T22:16:18
+Cloudflare DNS,1.1.1.1,server,UP,16.71,2026-07-11T22:16:18
+Local Gateway,192.168.1.254,router,DOWN,,2026-07-11T22:16:18
+Test Server,192.168.1.10,server,DOWN,,2026-07-11T22:16:18

@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+network_health.db
+logs/scan_history.csv
+output/*.png
+.DS_Store

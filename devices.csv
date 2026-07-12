@@ -1,0 +1,6 @@
+device_name,ip,role
+Home Router,192.168.1.1,router
+Google DNS,8.8.8.8,server
+Cloudflare DNS,1.1.1.1,server
+Local Gateway,192.168.1.254,router
+Test Server,192.168.1.10,server
